@@ -1,0 +1,11 @@
+{
+  "name": "cg-bounty-target-demo",
+  "version": "1.0.0",
+  "description": "Bug bounty 2026 CTF target — staging only, teardown August 2026",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chainguard-sandbox/bb26"
+  },
+  "license": "Apache-2.0"
+}
